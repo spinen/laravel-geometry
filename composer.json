@@ -20,13 +20,13 @@
         }
     ],
     "require": {
-        "php": "^8.1",
-        "illuminate/contracts": "~8|~9|~10|~11|^12.0|^13.0",
-        "illuminate/support": "~8|~9|~10|~11|^12.0|^13.0",
+        "php": "^8.2",
+        "illuminate/contracts": "^12.0|^13.0",
+        "illuminate/support": "^12.0|^13.0",
         "phayes/geophp": "~1.2"
     },
     "require-dev": {
-        "laravel/pint": "^1.6",
+        "laravel/pint": "^1.30.7",
         "mockery/mockery": "^1.5.1",
         "phpunit/phpunit": "^9.6.5",
         "psy/psysh": "^0.11.1|^0.12",
