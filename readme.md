@@ -20,9 +20,11 @@ Wrapper over the geoPHP Class to make it integrate with Laravel better.
 
 ### NOTES
 
-#### 1) If you need to use < php7.2, please stay with version 1.x
+#### 1) Requires PHP 8.2+ and Laravel 12 or 13
 
-#### 2) Aside from Laravel >= 5.5, the package below is required
+If you need Laravel 8-11, please stay with version 2.x. If you need to use < php7.2, please stay with version 1.x
+
+#### 2) Aside from Laravel, the package below is required
 
 * [phayes/geophp](https://github.com/phayes/geoPHP)
 
